@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白桃vlog_白桃vlog日常记录_白桃vlog生活方式</title>
+<meta name="description" content="白桃vlog品牌官方网站，专注记录白桃vlog日常生活、白桃vlog拍摄技巧与白桃vlog生活方式，分享真实细腻的白桃vlog影像。">
+<meta name="keywords" content="白桃vlog,白桃vlog日常,白桃vlog记录,白桃vlog生活方式,白桃vlog拍摄">
+<link rel="canonical" href="https://www.baitaovlog.example/">
+<meta property="og:title" content="白桃vlog_白桃vlog日常记录_白桃vlog生活方式">
+<meta property="og:description" content="白桃vlog品牌官方网站，记录白桃vlog日常生活、拍摄技巧与生活方式。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "白桃vlog",
+  "description": "白桃vlog是一个以日常生活记录为核心的视频日志品牌，分享白桃vlog拍摄技巧、白桃vlog生活方式与真实影像。",
+  "url": "https://www.baitaovlog.example/",
+  "logo": "https://www.baitaovlog.example/logo.png",
+  "sameAs": ["https://www.baitaovlog.example/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "白桃vlog",
+  "url": "https://www.baitaovlog.example/",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --peach:#e8737a;
+  --peach-deep:#c94f5b;
+  --peach-soft:#fdeeef;
+  --leaf:#4e8c78;
+  --ink:#22262b;
+  --ink-soft:#5b6470;
+  --line:#e6e3e6;
+  --bg:#fffdfd;
+  --bg-alt:#f7f4f6;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(34,38,43,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+p{margin:0 0 1.1em;color:var(--ink-soft);}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin:0 auto;}
+:focus-visible{outline:3px solid var(--peach-deep);outline-offset:3px;border-radius:6px;}
+
+/* ===== Header ===== */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,253,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;min-height:70px;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--peach-deep);display:flex;align-items:center;gap:.45rem;
+}
+.logo span.dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,#ffb3b8,#e8737a);
+  display:inline-block;
+}
+nav.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;
+}
+nav.main-nav a{
+  display:block;padding:.55rem .9rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-soft);transition:background .25s,color .25s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--peach-soft);color:var(--peach-deep);}
+nav.main-nav a.active{background:var(--peach);color:#fff;}
+.burger{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .6rem;cursor:pointer;
+}
+.burger span{display:block;width:22px;height:2px;background:var(--ink);margin:4px 0;transition:.3s;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#fff6f7 0%,#fdeeef 42%,#f3f8f6 100%);
+  padding:clamp(3rem,7vw,6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:38vw;height:38vw;
+  border-radius:50%;background:radial-gradient(circle,rgba(232,115,122,.18),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;position:relative;z-index:2;}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);font-weight:800;letter-spacing:-.01em;}
+.hero h1 em{font-style:normal;color:var(--peach-deep);}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);max-width:34em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 1.8rem;padding:0;list-style:none;}
+.hero-tags li{
+  font-size:.85rem;padding:.32rem .85rem;border-radius:999px;
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+}
+.hero-media{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);position:relative;}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .8s ease;}
+.hero-media:hover img{transform:scale(1.05);}
+.hero-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.1rem 1.2rem;
+  background:linear-gradient(to top,rgba(34,38,43,.72),transparent);
+  color:#fff;font-size:.88rem;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--peach);color:#fff;box-shadow:0 6px 18px rgba(232,115,122,.32);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--peach-deep);transform:translateY(-2px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink);}
+.btn-ghost:hover{border-color:var(--peach);color:var(--peach-deep);transform:translateY(-2px);}
+
+/* ===== Section base ===== */
+section.block{padding:clamp(2.8rem,6vw,5rem) 0;}
+.section-head{max-width:52rem;margin-bottom:2.2rem;}
+.section-head h2{
+  font-size:clamp(1.5rem,2.8vw,2.1rem);font-weight:800;
+  display:flex;align-items:center;gap:.6rem;
+}
+.section-head h2::before{
+  content:"";width:.5rem;height:1.3em;border-radius:4px;
+  background:linear-gradient(180deg,var(--peach),var(--leaf));
+  flex:none;
+}
+.bg-alt{background:var(--bg-alt);}
+
+/* ===== Cards ===== */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#f4cfd2;}
+.card-media{position:relative;overflow:hidden;}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .6s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(255,255,255,.94);
+  color:var(--peach-deep);font-size:.75rem;font-weight:700;
+  padding:.2rem .65rem;border-radius:999px;letter-spacing:.02em;
+}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.08rem;margin-bottom:.45rem;}
+.card-body p{font-size:.92rem;margin-bottom:.9rem;}
+.meta-row{
+  display:flex;align-items:center;gap:.9rem;margin-top:auto;
+  font-size:.82rem;color:var(--ink-soft);flex-wrap:wrap;
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  background:none;border:none;padding:.3rem .55rem;border-radius:999px;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  transition:background .2s,color .2s;
+}
+.icon-btn:hover,.icon-btn:focus-visible{background:var(--peach-soft);color:var(--peach-deep);}
+.icon-btn.liked{color:var(--peach-deep);font-weight:700;}
+.icon-btn.saved{color:var(--leaf);font-weight:700;}
+
+/* ===== Filter & Search ===== */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;
+  margin-bottom:1.8rem;justify-content:space-between;
+}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;
+  flex:1 1 260px;max-width:360px;
+}
+.search-box input{
+  border:none;background:none;outline:none;font-size:.92rem;flex:1;padding:.35rem 0;color:var(--ink);
+  font-family:inherit;
+}
+.search-box button{
+  background:var(--peach);color:#fff;border:none;border-radius:999px;
+  padding:.45rem .95rem;font-size:.85rem;cursor:pointer;font-weight:600;
+  transition:background .2s;
+}
+.search-box button:hover{background:var(--peach-deep);}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.38rem .95rem;font-size:.86rem;cursor:pointer;
+  transition:all .25s;
+}
+.chip:hover{border-color:var(--peach);color:var(--peach-deep);}
+.chip.active{background:var(--peach);border-color:var(--peach);color:#fff;}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-soft);font-size:.95rem;
+  padding:2.5rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-tip.show{display:block;}
+
+/* ===== Stats ===== */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1rem;transition:transform .3s,box-shadow .3s;
+}
+.stat:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.stat strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--peach-deep);font-weight:800;line-height:1.2;}
+.stat span{font-size:.86rem;color:var(--ink-soft);}
+
+/* ===== Steps ===== */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.5rem 1.3rem;position:relative;overflow:hidden;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:2.6rem;font-weight:800;color:var(--peach-soft);
+  position:absolute;right:.6rem;top:.1rem;line-height:1;
+}
+.step h3{font-size:1.02rem;position:relative;}
+.step p{font-size:.9rem;margin:0;position:relative;}
+
+/* ===== FAQ ===== */
+.faq-list{max-width:56rem;margin:0 auto;}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.85rem;overflow:hidden;transition:border-color .25s,box-shadow .25s;
+}
+details.faq[open]{border-color:#f4cfd2;box-shadow:var(--shadow);}
+summary.faq-q{
+  list-style:none;cursor:pointer;padding:1.05rem 1.25rem;font-weight:600;font-size:1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary.faq-q::-webkit-details-marker{display:none;}
+summary.faq-q::after{
+  content:"+";font-size:1.3rem;color:var(--peach-deep);font-weight:700;
+  transition:transform .3s;flex:none;
+}
+details.faq[open] summary.faq-q::after{transform:rotate(45deg);}
+.faq-a{padding:0 1.25rem 1.15rem;font-size:.94rem;color:var(--ink-soft);}
+
+/* ===== Timeline ===== */
+.timeline{position:relative;padding-left:1.8rem;border-left:2px solid var(--line);margin-left:.4rem;}
+.timeline-item{position:relative;padding-bottom:1.8rem;}
+.timeline-item::before{
+  content:"";position:absolute;left:-2.35rem;top:.45rem;
+  width:.85rem;height:.85rem;border-radius:50%;
+  background:#fff;border:3px solid var(--peach);
+}
+.timeline-item h3{font-size:1.02rem;margin-bottom:.25rem;}
+.timeline-item .date{font-size:.8rem;color:var(--peach-deep);font-weight:700;letter-spacing:.03em;}
+.timeline-item p{font-size:.93rem;margin:0;}
+
+/* ===== Quote / CTA ===== */
+.cta-band{
+  background:linear-gradient(135deg,#2f3a3f,#3d5049);
+  color:#f4f1ee;border-radius:24px;padding:clamp(2rem,5vw,3.4rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff;font-size:clamp(1.4rem,2.6vw,2rem);}
+.cta-band p{color:#cfd6d3;max-width:40rem;margin-bottom:0;}
+.cta-band .btn-primary{background:var(--peach);}
+.cta-band .btn-primary:hover{background:#fff;color:var(--peach-deep);}
+
+/* ===== Footer ===== */
+footer.site{
+  background:#22262b;color:#c3c8cd;padding:3.2rem 0 1.6rem;margin-top:3rem;
+  font-size:.9rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem;}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+footer.site ul{list-style:none;margin:0;padding:0;}
+footer.site li{margin-bottom:.5rem;}
+footer.site a:hover{color:#ffb3b8;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.82rem;color:#8d959d;
+}
+
+/* ===== Toast / Backtop ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.75rem 1.4rem;border-radius:999px;
+  font-size:.88rem;z-index:200;opacity:0;transition:transform .35s,opacity .35s;
+  box-shadow:var(--shadow);pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1;}
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:120;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--peach);color:#fff;font-size:1.1rem;
+  box-shadow:0 6px 18px rgba(232,115,122,.4);
+  opacity:0;visibility:hidden;transition:opacity .3s,transform .3s,visibility .3s;
+}
+#backTop.show{opacity:1;visibility:visible;}
+#backTop:hover{background:var(--peach-deep);transform:translateY(-3px);}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-media{order:-1;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  html{font-size:15.5px;}
+  .burger{display:block;}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 26px rgba(34,38,43,.1);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  nav.main-nav.open{max-height:420px;}
+  nav.main-nav ul{flex-direction:column;padding:.6rem 1.2rem 1.1rem;gap:.2rem;}
+  nav.main-nav a{padding:.7rem .9rem;}
+  .grid-2,.grid-3,.grid-4,.steps{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box{max-width:none;}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="白桃vlog 首页"><span class="dot" aria-hidden="true"></span>白桃vlog</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于白桃vlog</a></li>
+        <li><a href="#episodes">影像合集</a></li>
+        <li><a href="#lifestyle">生活方式</a></li>
+        <li><a href="#skills">拍摄手记</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>白桃vlog，把每一天拍成<em>值得回看的片段</em></h1>
+        <p class="lead">白桃vlog是一档以真实生活为底色的影像日志。我们记录清晨的第一杯水、街角缓慢落下的光、厨房里冒着热气的锅，也记录那些被忽略却值得被保存的小情绪。白桃vlog相信，日常不需要被修饰，只需要被认真地看见。</p>
+        <ul class="hero-tags">
+          <li>白桃vlog日常记录</li>
+          <li>白桃vlog拍摄技巧</li>
+          <li>白桃vlog生活方式</li>
+          <li>白桃vlog影像合集</li>
+        </ul>
+        <div class="btn-row">
+          <a href="#episodes" class="btn btn-primary">浏览白桃vlog合集</a>
+          <a href="#about" class="btn btn-ghost">了解白桃vlog</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80" alt="白桃vlog拍摄现场：创作者手持相机记录日常光影" loading="lazy" width="900" height="675">
+        <figcaption>白桃vlog · 记录清晨窗口透进来的第一束光</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于白桃vlog</h2>
+        <p>白桃vlog始于一次很普通的拍摄冲动：把生活里那些说不清楚的情绪，用画面留下来。从第一支三分钟的清晨记录开始，白桃vlog逐渐形成自己的节奏——不追求宏大叙事，只在意真实、细腻与温度。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h3>白桃vlog的影像主张</h3>
+          <p>我们坚持自然光优先、同期声优先、生活顺序优先。白桃vlog的镜头很少刻意摆布，更多时候是跟在生活后面，等一个恰好的瞬间自然发生。这样的处理方式让每一支白桃vlog都保留了呼吸感，也让观众在观看时更容易进入画面，而不是被画面推开。</p>
+          <p>在内容结构上，白桃vlog通常围绕一天中的几个时间节点展开：早晨、午后、傍晚与夜晚。每个节点对应不同的光线与情绪，也让白桃vlog的叙事天然具有清晰的时间线，便于观众跟随，也便于创作者在后期剪辑时保持稳定的节奏。</p>
+          <h3>为什么选择白桃vlog这样的名字</h3>
+          <p>白桃是一种带着微甜与浅粉色调的水果，不浓烈，却有存在感。白桃vlog希望传递的正是这种气质：温和但明确，柔软但有边界。名字里的“vlog”提醒我们始终以影像日志的方式说话，不夸张、不表演，把生活原本的样子交给观众。</p>
+        </div>
+        <div>
+          <figure class="card" style="height:100%">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=80" alt="白桃vlog创作桌面：相机、笔记本与一杯温水" loading="lazy" width="900" height="600">
+            </div>
+            <div class="card-body">
+              <h3>白桃vlog创作工作台</h3>
+              <p>每次拍摄前，白桃vlog会先写下三个关键词，它们决定了这一支片子的光线、色调与剪辑节奏。工作台上常备一杯温水与一本笔记，前者提醒自己慢下来，后者用来记录拍摄当天最真实的想法。</p>
+            </div>
+          </figure>
+        </div>
+      </div>
+      <div class="stats" style="margin-top:2.4rem">
+        <div class="stat"><strong>126+</strong><span>白桃vlog影像日志</span></div>
+        <div class="stat"><strong>48</strong><span>白桃vlog生活场景</span></div>
+        <div class="stat"><strong>9.6万</strong><span>白桃vlog关注观众</span></div>
+        <div class="stat"><strong>2026</strong><span>白桃vlog持续更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EPISODES ===== -->
+  <section class="block bg-alt" id="episodes">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>白桃vlog影像合集</h2>
+        <p>这里收录了白桃vlog不同主题的影像日志。你可以按标签筛选，也可以直接搜索关键词，找到与你当下心情最接近的那一支白桃vlog。每一支片子都保留了原始的拍摄日期与简短手记。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索白桃vlog主题，如 清晨、厨房、街角" aria-label="搜索白桃vlog影像合集">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <ul class="chips" id="chips" role="tablist" aria-label="白桃vlog主题筛选">
+          <li><button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button></li>
+          <li><button class="chip" data-filter="morning" role="tab" aria-selected="false">清晨</button></li>
+          <li><button class="chip" data-filter="food" role="tab" aria-selected="false">厨房</button></li>
+          <li><button class="chip" data-filter="street" role="tab" aria-selected="false">街角</button></li>
+          <li><button class="chip" data-filter="night" role="tab" aria-selected="false">夜晚</button></li>
+        </ul>
+      </div>
+
+      <div class="grid-3" id="episodeGrid">
+        <article class="card" data-cat="morning" data-title="白桃vlog清晨六点的窗边 晨光 记录">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=700&q=80" alt="白桃vlog清晨窗边：阳光落在白色窗帘与木桌上" loading="lazy" width="700" height="440">
+            <span class="badge">清晨</span>
+          </div>
+          <div class="card-body">
+            <h3>白桃vlog · 清晨六点的窗边</h3>
+            <p>六点十二分，光线刚刚越过楼顶。白桃vlog把镜头固定在窗边，等一杯水慢慢变凉，等窗帘被风轻轻掀起。没有旁白，只有远处偶尔的车声和楼下便利店开门的叮当。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" type="button">♥ <span class="like-num">218</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-title="白桃vlog厨房手记 一锅白桃果酱的午后">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=700&q=80" alt="白桃vlog厨房：灶台上煮着白桃果酱的锅" loading="lazy" width="700" height="440">
+            <span class="badge">厨房</span>
+          </div>
+          <div class="card-body">
+            <h3>白桃vlog · 一锅白桃果酱的午后</h3>
+            <p>午后三点，白桃vlog用两斤白桃和一点点柠檬汁熬了一锅果酱。从削皮到收汁，锅边的水汽把厨房变成了一个安静的小房间，玻璃罐在台面上排成一排。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" type="button">♥ <span class="like-num">164</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="street" data-title="白桃vlog街角慢镜头 雨后 巷口">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=80" alt="白桃vlog街角：雨后路面倒映着招牌的灯光" loading="lazy" width="700" height="440">
+            <span class="badge">街角</span>
+          </div>
+          <div class="card-body">
+            <h3>白桃vlog · 街角慢镜头</h3>
+            <p>一场雨刚停，白桃vlog带着相机在巷口来回走了三趟。积水里的招牌倒影被脚步踩碎又重新拼好，卖糖炒栗子的摊主把灯箱擦了一遍，白桃vlog就站在那里等灯亮起来。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" type="button">♥ <span class="like-num">302</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="night" data-title="白桃vlog夜晚台灯 阅读 独处">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=80" alt="白桃vlog夜晚：台灯下摊开的书与一支铅笔" loading="lazy" width="700" height="440">
+            <span class="badge">夜晚</span>
+          </div>
+          <div class="card-body">
+            <h3>白桃vlog · 台灯下的四十分钟</h3>
+            <p>白桃vlog的夜晚通常由一盏台灯开始。关掉顶灯，只留桌面一小片暖黄，翻几页书，写三行字，再抬头看看窗外的城市。这四十分钟不属于工作，也不属于任何人。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" type="button">♥ <span class="like-num">276</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="morning" data-title="白桃vlog阳台 午餐 绿植 微风">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1463740839922-2b7b7e8e1f7e?auto=format&fit=crop&w=700&q=80" alt="白桃vlog阳台：绿植与小桌上一份简单午餐" loading="lazy" width="700" height="440">
+            <span class="badge">清晨</span>
+          </div>
+          <div class="card-body">
+            <h3>白桃vlog · 阳台上的简单午餐</h3>
+            <p>天气好的时候，白桃vlog会把午餐搬到阳台。一小碗面，一份拌菜，风把桌布的角吹起来又放下。镜头对着绿植，偶尔拍到自己夹面的手，日子被记录得很轻。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" type="button">♥ <span class="like-num">141</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="street" data-title="白桃vlog菜市场 早晨 烟火气">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=700&q=80" alt="白桃vlog菜市场：摊位上摆满新鲜蔬果与手写价签" loading="lazy" width="700" height="440">
+            <span class="badge">街角</span>
+          </div>
+          <div class="card-body">
+            <h3>白桃vlog · 菜市场的早晨</h3>
+            <p>白桃vlog在七点半走进菜市场，摊位上还挂着水珠。挑菜的人、称重的人、吆喝的人，声音叠在一起，形成一种非常具体的日常。白桃vlog说，这是最容易被忽略的热闹。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" type="button">♥ <span class="like-num">195</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的白桃vlog影像，试试换个关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- ===== LIFESTYLE ===== -->
+  <section class="block" id="lifestyle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>白桃vlog生活方式</h2>
+        <p>白桃vlog不只是一种拍摄形式，更是一种对待时间的方式。以下四个维度，构成了白桃vlog长期坚持的日常结构，也是许多观众开始记录自己生活时的参考。</p>
+      </div>
+      <div class="grid-4">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80" alt="白桃vlog慢早晨：手冲咖啡与窗边光线" loading="lazy" width="600" height="380">
+          </div>
+          <div class="card-body">
+            <h3>慢早晨</h3>
+            <p>白桃vlog把起床后的第一小时留给自己：不刷消息，先烧水、开窗、整理桌面。慢下来之后，一天的开头会变得清晰而稳定。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80" alt="白桃vlog一人食：木桌上的一碗热汤面" loading="lazy" width="600" height="380">
+          </div>
+          <div class="card-body">
+            <h3>一人食</h3>
+            <p>一个人也要好好吃饭。白桃vlog的一人食讲究简单、温热与规律，把做饭的过程当成放松，而不是任务。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=600&q=80" alt="白桃vlog散步：傍晚林荫路与斜射阳光" loading="lazy" width="600" height="380">
+          </div>
+          <div class="card-body">
+            <h3>不赶路的散步</h3>
+            <p>白桃vlog习惯在没有目的地的时候出门走一走。不看导航，不设定距离，只跟着光线走，往往能遇到平常忽略的角落。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=600&q=80" alt="白桃vlog手写记录：笔记本上的字迹与贴纸" loading="lazy" width="600" height="380">
+          </div>
+          <div class="card-body">
+            <h3>手写的仪式</h3>
+            <p>白桃vlog坚持用纸笔写每日一句。手写比打字慢，却能把当天的情绪留在纸上，也常常成为下一支白桃vlog的灵感来源。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="block bg-alt" id="skills">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>白桃vlog拍摄手记</h2>
+        <p>很多人问白桃vlog为什么看起来“很舒服”。其实关键在于流程，而不是设备。下面这套四步法，是白桃vlog长期使用的拍摄节奏，适合刚开始尝试影像记录的朋友。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先定一个关键词</h3>
+          <p>每支白桃vlog只围绕一个关键词展开，比如“等待”“收尾”“整理”。关键词确定后，拍什么、怎么剪、配什么音乐都会自然收敛。</p>
+        </div>
+        <div class="step">
+          <h3>跟着光走</h3>
+          <p>白桃vlog优先使用自然光。清晨的侧光、午后的窗光、傍晚的逆光各有性格，先找到当天最好的光，再决定拍哪里。</p>
+        </div>
+        <div class="step">
+          <h3>保留同期声</h3>
+          <p>环境声是白桃vlog的重要组成部分。水声、翻书声、锅盖轻碰的声音，往往比配乐更能把观众带回现场。</p>
+        </div>
+        <div class="step">
+          <h3>剪辑做减法</h3>
+          <p>白桃vlog的成片通常在三分半以内。删掉重复的镜头，留下最有情绪的两三个瞬间，让片子有留白，也有余味。</p>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:2.4rem">
+        <div>
+          <h3>常见器材推荐（白桃vlog亲测）</h3>
+          <p>白桃vlog并不鼓励一次买齐设备。一台能拍 4K 的手机、一支领夹麦克风、一只小巧三脚架，就足以完成绝大多数日常记录。手机的优势是随时可用，三脚架保证画面稳定，麦克风则解决环境下人声听不清的问题。若预算允许，可再加一盏小型补光灯，在傍晚室内拍摄时使用，但白桃vlog更建议先学会利用窗光。</p>
+          <p>关于后期，白桃vlog常用的是轻量剪辑工具。调色偏向降低对比、保留肤色真实，饱和度略降，让画面看起来接近眼睛看到的样子，而不是刻意加滤镜。</p>
+        </div>
+        <div>
+          <h3>白桃vlog的画面构图习惯</h3>
+          <p>白桃vlog的镜头很少完全居中，更多采用三分法与低角度。拍摄桌面时，镜头略低于杯口，能让热气与食物更有层次；拍摄人物时，留出视线方向的空间，画面会更松弛。白桃vlog也偏爱在画面边缘保留一点“多余”的东西，比如半截窗帘、一只没收拾的杯子，因为这些细节让画面显得真实。</p>
+          <p>此外，白桃vlog建议每支片子至少保留一个空镜，它可以是一段光、一片树叶或一扇窗，用来在剪辑中承担过渡与停顿。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWS ===== -->
+  <section class="block" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>白桃vlog动态资讯</h2>
+        <p>白桃vlog的更新计划、线下活动与创作札记，都会在这里第一时间公布。你可以按时间顺序了解白桃vlog最近的动向。</p>
+      </div>
+      <div class="grid-2">
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="date">2026年11月 · 冬初特辑</span>
+            <h3>白桃vlog冬日晨间系列上线</h3>
+            <p>白桃vlog推出冬日晨间系列共六支短片，记录天亮得越来越晚的清晨。系列保持白桃vlog一贯的自然光风格，并首次加入无旁白纯环境声版本。</p>
+          </div>
+          <div class="timeline-item">
+            <span class="date">2026年10月 · 线下分享</span>
+            <h3>白桃vlog影像记录工作坊</h3>
+            <p>白桃vlog在城南一间独立书店举办了一场小型工作坊，围绕“如何拍好一支三分钟的生活记录”展开，现场演示了白桃vlog的拍摄四步法与剪辑做减法的思路。</p>
+          </div>
+          <div class="timeline-item">
+            <span class="date">2026年9月 · 内容调整</span>
+            <h3>白桃vlog更新节奏改为双周更</h3>
+            <p>为保证每支白桃vlog的完成度，更新频率由每周调整为双周。白桃vlog表示，慢一点更接近影像日志原本的节奏，也能留出更多时间生活。</p>
+          </div>
+          <div class="timeline-item">
+            <span class="date">2026年8月 · 夏日记录</span>
+            <h3>白桃vlog夏日街角系列收官</h3>
+            <p>历时两个月，白桃vlog走完了十二个不同街角，记录了从午后到夜里的城市切片。系列最后一支以雨后的巷口收尾，成为白桃vlog收藏量最高的一支。</p>
+          </div>
+        </div>
+        <div>
+          <figure class="card">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="白桃vlog工作坊现场：几位参与者围坐讨论拍摄方案" loading="lazy" width="800" height="500">
+            </div>
+            <div class="card-body">
+              <h3>白桃vlog工作坊现场记录</h3>
+              <p>参与者带着各自的手机与相机，写下三个关键词，然后分散到书店周围拍摄。两个小时后回到桌前，把素材投到屏幕上一起看。白桃vlog强调，记录的第一步永远是先拍，而不是先想完美。</p>
+              <div class="meta-row">
+                <button class="icon-btn like-btn" type="button">♥ <span class="like-num">87</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== QUOTE ===== -->
+  <section class="block">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>白桃vlog，邀请你一起记录</h2>
+          <p>如果你也有一支还没开始拍的白桃vlog，不妨从今天的三分钟开始。写下一个关键词，找到最好的光，打开相机，然后安静地等生活发生。</p>
+        </div>
+        <button class="btn btn-primary" id="shareBtn" type="button">复制白桃vlog主页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="block bg-alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>白桃vlog常见问答</h2>
+        <p>关于白桃vlog的更新节奏、拍摄入门与内容选择，这里整理了几个被问得最多的问题，希望可以帮助你更快开始自己的影像记录。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary class="faq-q">白桃vlog多久更新一次？</summary>
+          <div class="faq-a">白桃vlog目前采用双周更新节奏，每支片子从构思、拍摄到剪辑大约需要十天。遇到季节主题或线下活动时，会临时增加短片内容，具体可关注本页的动态资讯板块。</div>
+        </details>
+        <details class="faq">
+          <summary class="faq-q">完全不会拍摄，能开始做白桃vlog吗？</summary>
+          <div class="faq-a">可以。白桃vlog最初也是从手机拍摄开始的。建议先固定一个机位、使用自然光、保留同期声，把三分钟以内的片子剪出来。不要一开始就追求画面完美，先让拍摄成为习惯，白桃vlog的质感会随着时间慢慢出现。</div>
+        </details>
+        <details class="faq">
+          <summary class="faq-q">白桃vlog为什么很少使用滤镜？</summary>
+          <div class="faq-a">白桃vlog更希望画面接近眼睛看到的样子。过重的滤镜会掩盖真实的光线与肤色，也会让不同时期的片子难以统一。白桃vlog的调色原则是轻度调整，保留现场感与温度。</div>
+        </details>
+        <details class="faq">
+          <summary class="faq-q">白桃vlog的素材可以转发或引用吗？</summary>
+          <div class="faq-a">欢迎在注明来源的前提下分享白桃vlog的链接与截图。如需在商业场景或二次创作中使用完整画面，请通过页面底部的品牌联系方式与我们沟通，白桃vlog会尽量给出明确答复。</div>
+        </details>
+        <details class="faq">
+          <summary class="faq-q">白桃vlog下一阶段会尝试什么新内容？</summary>
+          <div class="faq-a">白桃vlog正在筹备一组以“声音”为主题的短记录，尝试减少画面冲击，更多依靠环境声与细节特写来讲述日常。同时也在整理一份适合新手的白桃vlog拍摄清单，预计在下一个季度发布。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>白桃vlog</h3>
+        <p style="color:#9aa2a9">白桃vlog是一个以真实生活为核心的影像日志品牌，持续分享白桃vlog日常记录、白桃vlog拍摄技巧与白桃vlog生活方式，让平凡的日子被温柔保存。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于白桃vlog</a></li>
+          <li><a href="#episodes">白桃vlog影像合集</a></li>
+          <li><a href="#lifestyle">白桃vlog生活方式</a></li>
+          <li><a href="#skills">白桃vlog拍摄手记</a></li>
+          <li><a href="#faq">白桃vlog常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>合作邮箱：hello@baitaovlog.example</li>
+          <li>更新频率：双周更新</li>
+          <li>内容方向：日常影像日志</li>
+          <li>更新日期：2026年12月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 白桃vlog 版权所有。所有画面与文字均为白桃vlog原创记录。</span>
+      <span>白桃vlog，认真记录每一段日常。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.toggle('liked')){
+        numEl.textContent = n + 1;
+        showToast('已为这支白桃vlog点赞');
+      }else{
+        numEl.textContent = n;
+        showToast('已取消点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏到你的白桃vlog清单');
+      }else{
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#episodeGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = currentCat === 'all' || cat === currentCat;
+      var matchKw = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('已按“' + searchInput.value.trim() + '”筛选白桃vlog');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var link = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('白桃vlog主页链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持一键复制，请手动复制');
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.main-nav a');
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s.getAttribute('id');
+    });
+    if(current === 'top' || !current) current = 'about';
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+    updateActive();
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  updateActive();
+})();
+</script>
+</body>
+</html>
